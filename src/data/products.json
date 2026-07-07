@@ -1,0 +1,289 @@
+[
+  {
+    "id": "43g5210",
+    "model": "43G5210",
+    "name": "IRIS Smart TV 43\" Full HD",
+    "category": "TV",
+    "brand": "IRIS",
+    "image": "https://images.unsplash.com/photo-1593359677879-a4bb92f4834a?w=800&q=80",
+    "description": "Téléviseur Smart Full HD 43 pouces avec Android TV, Wi-Fi intégré et interface intuitive.",
+    "specifications": [
+      { "label": "Taille de l'écran", "value": "43 pouces" },
+      { "label": "Résolution", "value": "1920 × 1080 (Full HD)" },
+      { "label": "Système", "value": "Android TV 11" },
+      { "label": "Processeur", "value": "Quad-Core 1.5 GHz" },
+      { "label": "RAM", "value": "2 Go" },
+      { "label": "Stockage", "value": "16 Go" },
+      { "label": "Wi-Fi", "value": "802.11 b/g/n (2.4GHz)" },
+      { "label": "Bluetooth", "value": "5.0" },
+      { "label": "HDMI", "value": "3 × HDMI 2.0" },
+      { "label": "USB", "value": "2 × USB 2.0" },
+      { "label": "Consommation", "value": "85W" },
+      { "label": "Dimensions", "value": "964 × 578 × 205 mm" },
+      { "label": "Poids", "value": "7.2 kg (avec support)" }
+    ],
+    "manuals": [
+      {
+        "title": "Manuel d'utilisation",
+        "language": "Français",
+        "fileSize": "4.2 MB",
+        "url": "#"
+      },
+      {
+        "title": "دليل المستخدم",
+        "language": "العربية",
+        "fileSize": "3.8 MB",
+        "url": "#"
+      },
+      {
+        "title": "User Manual",
+        "language": "English",
+        "fileSize": "3.9 MB",
+        "url": "#"
+      }
+    ],
+    "firmware": [
+      {
+        "version": "V3.2.1",
+        "releaseDate": "2024-11-15",
+        "fileSize": "256 MB",
+        "changelog": "Amélioration de la stabilité Wi-Fi, correction de bugs audio, mise à jour des applications système.",
+        "url": "#"
+      },
+      {
+        "version": "V3.1.0",
+        "releaseDate": "2024-07-20",
+        "fileSize": "248 MB",
+        "changelog": "Amélioration des performances générales, support HDR10 amélioré.",
+        "url": "#"
+      }
+    ],
+    "warranty": {
+      "duration": "2 ans",
+      "coverage": "Défauts de fabrication et pannes techniques",
+      "exclusions": ["Dommages physiques", "Dommages causés par l'eau", "Usure normale", "Modifications non autorisées"],
+      "conditions": ["Conserver la facture d'achat", "Ne pas démonter l'appareil", "Contacter un centre SAV agréé"]
+    },
+    "faqs": [
+      {
+        "id": "faq-43g-1",
+        "question": "Comment connecter mon téléviseur au Wi-Fi ?",
+        "answer": "Allez dans Paramètres > Réseau > Wi-Fi, activez le Wi-Fi et sélectionnez votre réseau."
+      },
+      {
+        "id": "faq-43g-2",
+        "question": "Comment mettre à jour le firmware ?",
+        "answer": "Allez dans Paramètres > À propos > Mise à jour du système. Le téléviseur vérifiera automatiquement les mises à jour disponibles."
+      },
+      {
+        "id": "faq-43g-3",
+        "question": "Mon téléviseur ne démarre plus, que faire ?",
+        "answer": "Débranchez le câble d'alimentation pendant 30 secondes, puis rebranchez-le. Si le problème persiste, contactez un centre SAV agréé."
+      }
+    ],
+    "tags": ["smart tv", "full hd", "android", "43 pouces"],
+    "releaseYear": 2023
+  },
+  {
+    "id": "55uhd4k",
+    "model": "55UHD4K",
+    "name": "IRIS Smart TV 55\" 4K Ultra HD",
+    "category": "TV",
+    "brand": "IRIS",
+    "image": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&q=80",
+    "description": "Téléviseur Smart 4K UHD 55 pouces avec Dolby Vision, HDR10+ et son Dolby Atmos.",
+    "specifications": [
+      { "label": "Taille de l'écran", "value": "55 pouces" },
+      { "label": "Résolution", "value": "3840 × 2160 (4K UHD)" },
+      { "label": "Système", "value": "Android TV 12" },
+      { "label": "Processeur", "value": "Hexa-Core 2.0 GHz" },
+      { "label": "RAM", "value": "3 Go" },
+      { "label": "Stockage", "value": "32 Go" },
+      { "label": "Wi-Fi", "value": "802.11 ac (2.4GHz & 5GHz)" },
+      { "label": "Bluetooth", "value": "5.2" },
+      { "label": "HDMI", "value": "4 × HDMI 2.1" },
+      { "label": "USB", "value": "3 × USB 3.0" },
+      { "label": "HDR", "value": "Dolby Vision, HDR10+" },
+      { "label": "Audio", "value": "Dolby Atmos, 30W" },
+      { "label": "Consommation", "value": "120W" }
+    ],
+    "manuals": [
+      { "title": "Manuel d'utilisation", "language": "Français", "fileSize": "5.1 MB", "url": "#" },
+      { "title": "User Manual", "language": "English", "fileSize": "4.8 MB", "url": "#" }
+    ],
+    "firmware": [
+      {
+        "version": "V4.1.2",
+        "releaseDate": "2025-01-10",
+        "fileSize": "312 MB",
+        "changelog": "Support AV1 codec, amélioration Dolby Vision, correction bugs Netflix.",
+        "url": "#"
+      }
+    ],
+    "warranty": {
+      "duration": "2 ans",
+      "coverage": "Défauts de fabrication et pannes techniques",
+      "exclusions": ["Dommages physiques", "Dommages liquides", "Usure normale"],
+      "conditions": ["Conserver la facture", "Centre SAV agréé uniquement"]
+    },
+    "faqs": [
+      {
+        "id": "faq-55-1",
+        "question": "Comment activer Dolby Vision ?",
+        "answer": "Dolby Vision s'active automatiquement avec les contenus compatibles. Vérifiez que le mode image est réglé sur 'Automatique'."
+      }
+    ],
+    "tags": ["smart tv", "4k", "uhd", "dolby", "55 pouces"],
+    "releaseYear": 2024
+  },
+  {
+    "id": "iris-a52",
+    "model": "IRIS A52",
+    "name": "IRIS A52 Smartphone 128Go",
+    "category": "Smartphone",
+    "brand": "IRIS",
+    "image": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=800&q=80",
+    "description": "Smartphone 4G avec écran AMOLED 6.5\", triple caméra 64MP et batterie 5000mAh.",
+    "specifications": [
+      { "label": "Écran", "value": "6.5\" AMOLED 90Hz" },
+      { "label": "Processeur", "value": "Octa-Core 2.3 GHz" },
+      { "label": "RAM", "value": "6 Go" },
+      { "label": "Stockage", "value": "128 Go (extensible)" },
+      { "label": "Caméra principale", "value": "64 MP f/1.8" },
+      { "label": "Caméra selfie", "value": "16 MP" },
+      { "label": "Batterie", "value": "5000 mAh, charge 33W" },
+      { "label": "OS", "value": "Android 13" },
+      { "label": "Réseau", "value": "4G LTE, WiFi 6, Bluetooth 5.1" },
+      { "label": "NFC", "value": "Oui" }
+    ],
+    "manuals": [
+      { "title": "Guide rapide", "language": "Français", "fileSize": "2.1 MB", "url": "#" }
+    ],
+    "firmware": [
+      {
+        "version": "A52-V2.3.1",
+        "releaseDate": "2025-02-01",
+        "fileSize": "1.8 GB",
+        "changelog": "Patch de sécurité mars 2025, amélioration appareil photo, optimisation batterie.",
+        "url": "#"
+      }
+    ],
+    "warranty": {
+      "duration": "1 an",
+      "coverage": "Défauts de fabrication",
+      "exclusions": ["Écran cassé", "Dommages eau", "Déblocage non autorisé"],
+      "conditions": ["IMEI non modifié", "Facture obligatoire"]
+    },
+    "faqs": [
+      {
+        "id": "faq-a52-1",
+        "question": "Comment réinitialiser mon téléphone ?",
+        "answer": "Allez dans Paramètres > Gestion générale > Réinitialisation > Réinitialisation des données d'usine."
+      }
+    ],
+    "tags": ["smartphone", "4g", "android", "amoled"],
+    "releaseYear": 2024
+  },
+  {
+    "id": "iris-tab10",
+    "model": "IRIS TAB 10",
+    "name": "IRIS Tab 10 Tablette 4G",
+    "category": "Tablet",
+    "brand": "IRIS",
+    "image": "https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?w=800&q=80",
+    "description": "Tablette 4G 10.4\" avec écran FHD, stylet inclus et autonomie de 12 heures.",
+    "specifications": [
+      { "label": "Écran", "value": "10.4\" IPS FHD 2000×1200" },
+      { "label": "Processeur", "value": "Octa-Core 2.0 GHz" },
+      { "label": "RAM", "value": "4 Go" },
+      { "label": "Stockage", "value": "64 Go" },
+      { "label": "Batterie", "value": "8000 mAh" },
+      { "label": "OS", "value": "Android 13" },
+      { "label": "Réseau", "value": "4G LTE + WiFi" },
+      { "label": "Stylet", "value": "Inclus" }
+    ],
+    "manuals": [
+      { "title": "Manuel d'utilisation", "language": "Français", "fileSize": "3.2 MB", "url": "#" }
+    ],
+    "firmware": [],
+    "warranty": {
+      "duration": "1 an",
+      "coverage": "Défauts de fabrication",
+      "exclusions": ["Écran cassé", "Dommages physiques"],
+      "conditions": ["Facture obligatoire"]
+    },
+    "faqs": [],
+    "tags": ["tablette", "4g", "android", "stylet"],
+    "releaseYear": 2023
+  },
+  {
+    "id": "iris-ac12",
+    "model": "IRIS AC12000",
+    "name": "IRIS Climatiseur Split 12000 BTU",
+    "category": "Air Conditioner",
+    "brand": "IRIS",
+    "image": "https://images.unsplash.com/photo-1585771724684-38269d6639fd?w=800&q=80",
+    "description": "Climatiseur split mural Inverter 12000 BTU avec mode chauffage/refroidissement et Wi-Fi intégré.",
+    "specifications": [
+      { "label": "Capacité", "value": "12000 BTU/h" },
+      { "label": "Type", "value": "Split mural Inverter" },
+      { "label": "Classe énergétique", "value": "A++" },
+      { "label": "Réfrigérant", "value": "R32" },
+      { "label": "Wi-Fi", "value": "Contrôle via application" },
+      { "label": "Modes", "value": "Refroidissement, Chauffage, Ventilation, Auto" },
+      { "label": "Débit d'air", "value": "600 m³/h" },
+      { "label": "Bruit (unité intérieure)", "value": "21 dB" }
+    ],
+    "manuals": [
+      { "title": "Manuel d'installation", "language": "Français", "fileSize": "6.4 MB", "url": "#" },
+      { "title": "دليل التركيب", "language": "العربية", "fileSize": "5.9 MB", "url": "#" }
+    ],
+    "firmware": [],
+    "warranty": {
+      "duration": "3 ans (compresseur 5 ans)",
+      "coverage": "Pièces et main d'œuvre",
+      "exclusions": ["Installation incorrecte", "Dommages externes"],
+      "conditions": ["Installation par technicien agréé", "Entretien annuel requis"]
+    },
+    "faqs": [
+      {
+        "id": "faq-ac-1",
+        "question": "Mon climatiseur fuit, que faire ?",
+        "answer": "Une petite condensation est normale. Si la fuite est importante, vérifiez que le tuyau de drainage n'est pas obstrué. Si le problème persiste, contactez un centre SAV agréé."
+      }
+    ],
+    "tags": ["climatiseur", "split", "inverter", "12000 btu"],
+    "releaseYear": 2023
+  },
+  {
+    "id": "iris-wm8",
+    "model": "IRIS WM8KG",
+    "name": "IRIS Lave-linge Frontal 8 kg",
+    "category": "Washing Machine",
+    "brand": "IRIS",
+    "image": "https://images.unsplash.com/photo-1626806787461-102c1bfaaea1?w=800&q=80",
+    "description": "Lave-linge frontal 8 kg avec 15 programmes, technologie Inverter et classe énergétique A+++.",
+    "specifications": [
+      { "label": "Capacité", "value": "8 kg" },
+      { "label": "Vitesse d'essorage", "value": "1400 tr/min" },
+      { "label": "Classe énergétique", "value": "A+++" },
+      { "label": "Programmes", "value": "15 programmes" },
+      { "label": "Technologie", "value": "Moteur Inverter" },
+      { "label": "Consommation eau", "value": "49 litres" },
+      { "label": "Dimensions", "value": "600 × 595 × 850 mm" }
+    ],
+    "manuals": [
+      { "title": "Manuel d'utilisation", "language": "Français", "fileSize": "3.8 MB", "url": "#" }
+    ],
+    "firmware": [],
+    "warranty": {
+      "duration": "2 ans (moteur 10 ans)",
+      "coverage": "Pièces et main d'œuvre",
+      "exclusions": ["Dommages causés par une mauvaise utilisation", "Corps étrangers"],
+      "conditions": ["Ne pas surcharger", "Utiliser détergent adapté"]
+    },
+    "faqs": [],
+    "tags": ["lave-linge", "frontal", "8kg", "inverter"],
+    "releaseYear": 2022
+  }
+]

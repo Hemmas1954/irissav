@@ -1,0 +1,269 @@
+[
+  {
+    "id": "rep-2024-001",
+    "customerName": "Ahmed Benali",
+    "productModel": "43G5210",
+    "productCategory": "TV",
+    "serialNumber": "IRIS43G2024001234",
+    "currentStatus": "in_progress",
+    "estimatedDate": "2025-07-15",
+    "serviceCenter": "Centre SAV IRIS Alger Centre",
+    "technician": "M. Karim Boudjelal",
+    "notes": "Remplacement du panneau LCD en cours. Pièce commandée.",
+    "timeline": [
+      {
+        "status": "received",
+        "label": "Réception",
+        "description": "Appareil reçu et enregistré au centre SAV.",
+        "date": "2025-07-05",
+        "completed": true,
+        "active": false
+      },
+      {
+        "status": "diagnosis",
+        "label": "Diagnostic",
+        "description": "Diagnostic technique complet effectué. Problème identifié : panneau LCD défectueux.",
+        "date": "2025-07-07",
+        "completed": true,
+        "active": false
+      },
+      {
+        "status": "in_progress",
+        "label": "Réparation en cours",
+        "description": "Réparation en cours. Pièce de remplacement commandée.",
+        "date": "2025-07-09",
+        "completed": false,
+        "active": true
+      },
+      {
+        "status": "ready",
+        "label": "Prêt pour retrait",
+        "description": "Appareil réparé et prêt à être retiré.",
+        "date": null,
+        "completed": false,
+        "active": false
+      },
+      {
+        "status": "delivered",
+        "label": "Livré",
+        "description": "Appareil remis au client.",
+        "date": null,
+        "completed": false,
+        "active": false
+      }
+    ]
+  },
+  {
+    "id": "rep-2024-002",
+    "customerName": "Fatima Zohra Amrani",
+    "productModel": "IRIS A52",
+    "productCategory": "Smartphone",
+    "serialNumber": "IRISA52000456789",
+    "currentStatus": "ready",
+    "estimatedDate": "2025-07-08",
+    "serviceCenter": "Centre SAV IRIS Oran",
+    "technician": "M. Sofiane Brahimi",
+    "notes": "Remplacement de l'écran et de la batterie terminé.",
+    "timeline": [
+      {
+        "status": "received",
+        "label": "Réception",
+        "description": "Appareil reçu et enregistré.",
+        "date": "2025-07-01",
+        "completed": true,
+        "active": false
+      },
+      {
+        "status": "diagnosis",
+        "label": "Diagnostic",
+        "description": "Écran fissuré et batterie défaillante.",
+        "date": "2025-07-02",
+        "completed": true,
+        "active": false
+      },
+      {
+        "status": "in_progress",
+        "label": "Réparation en cours",
+        "description": "Remplacement de l'écran et de la batterie.",
+        "date": "2025-07-04",
+        "completed": true,
+        "active": false
+      },
+      {
+        "status": "ready",
+        "label": "Prêt pour retrait",
+        "description": "Votre téléphone est réparé et prêt à être retiré.",
+        "date": "2025-07-07",
+        "completed": false,
+        "active": true
+      },
+      {
+        "status": "delivered",
+        "label": "Livré",
+        "description": "Appareil remis au client.",
+        "date": null,
+        "completed": false,
+        "active": false
+      }
+    ]
+  },
+  {
+    "id": "rep-2024-003",
+    "customerName": "Mohammed Hadjou",
+    "productModel": "IRIS AC12000",
+    "productCategory": "Air Conditioner",
+    "serialNumber": "IRISAC12000789",
+    "currentStatus": "delivered",
+    "estimatedDate": "2025-06-20",
+    "serviceCenter": "Centre SAV IRIS Constantine",
+    "technician": "M. Yacine Mebarki",
+    "notes": "Réparation du compresseur et recharge en gaz réfrigérant.",
+    "timeline": [
+      {
+        "status": "received",
+        "label": "Réception",
+        "description": "Appareil reçu et enregistré.",
+        "date": "2025-06-14",
+        "completed": true,
+        "active": false
+      },
+      {
+        "status": "diagnosis",
+        "label": "Diagnostic",
+        "description": "Compresseur défaillant, fuite de gaz R32.",
+        "date": "2025-06-15",
+        "completed": true,
+        "active": false
+      },
+      {
+        "status": "in_progress",
+        "label": "Réparation en cours",
+        "description": "Remplacement du compresseur et recharge gaz.",
+        "date": "2025-06-17",
+        "completed": true,
+        "active": false
+      },
+      {
+        "status": "ready",
+        "label": "Prêt pour retrait",
+        "description": "Réparation terminée avec succès.",
+        "date": "2025-06-19",
+        "completed": true,
+        "active": false
+      },
+      {
+        "status": "delivered",
+        "label": "Livré",
+        "description": "Climatiseur remis au client.",
+        "date": "2025-06-20",
+        "completed": true,
+        "active": false
+      }
+    ]
+  },
+  {
+    "id": "rep-2024-004",
+    "customerName": "Lynda Bensalem",
+    "productModel": "55UHD4K",
+    "productCategory": "TV",
+    "serialNumber": "IRIS55UHD2024555",
+    "currentStatus": "diagnosis",
+    "estimatedDate": "2025-07-20",
+    "serviceCenter": "Centre SAV IRIS Sétif",
+    "technician": "M. Bilal Ouchen",
+    "timeline": [
+      {
+        "status": "received",
+        "label": "Réception",
+        "description": "Téléviseur reçu au centre SAV.",
+        "date": "2025-07-06",
+        "completed": true,
+        "active": false
+      },
+      {
+        "status": "diagnosis",
+        "label": "Diagnostic",
+        "description": "Diagnostic en cours par le technicien.",
+        "date": "2025-07-08",
+        "completed": false,
+        "active": true
+      },
+      {
+        "status": "in_progress",
+        "label": "Réparation en cours",
+        "description": "En attente.",
+        "date": null,
+        "completed": false,
+        "active": false
+      },
+      {
+        "status": "ready",
+        "label": "Prêt pour retrait",
+        "description": "En attente.",
+        "date": null,
+        "completed": false,
+        "active": false
+      },
+      {
+        "status": "delivered",
+        "label": "Livré",
+        "description": "En attente.",
+        "date": null,
+        "completed": false,
+        "active": false
+      }
+    ]
+  },
+  {
+    "id": "rep-2024-005",
+    "customerName": "Rachid Kherroubi",
+    "productModel": "IRIS WM8KG",
+    "productCategory": "Washing Machine",
+    "serialNumber": "IRISWM8KG2023099",
+    "currentStatus": "received",
+    "estimatedDate": "2025-07-25",
+    "serviceCenter": "Centre SAV IRIS Blida",
+    "timeline": [
+      {
+        "status": "received",
+        "label": "Réception",
+        "description": "Lave-linge reçu et enregistré au centre SAV.",
+        "date": "2025-07-07",
+        "completed": false,
+        "active": true
+      },
+      {
+        "status": "diagnosis",
+        "label": "Diagnostic",
+        "description": "En attente du technicien.",
+        "date": null,
+        "completed": false,
+        "active": false
+      },
+      {
+        "status": "in_progress",
+        "label": "Réparation en cours",
+        "description": "En attente.",
+        "date": null,
+        "completed": false,
+        "active": false
+      },
+      {
+        "status": "ready",
+        "label": "Prêt pour retrait",
+        "description": "En attente.",
+        "date": null,
+        "completed": false,
+        "active": false
+      },
+      {
+        "status": "delivered",
+        "label": "Livré",
+        "description": "En attente.",
+        "date": null,
+        "completed": false,
+        "active": false
+      }
+    ]
+  }
+]

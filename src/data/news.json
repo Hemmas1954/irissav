@@ -1,0 +1,32 @@
+[
+  {
+    "id": "news-001",
+    "title": "IRIS lance sa nouvelle gamme de téléviseurs 4K QLED 2025",
+    "excerpt": "Découvrez la nouvelle gamme de téléviseurs QLED IRIS avec technologie Quantum Dot pour des couleurs exceptionnelles.",
+    "content": "IRIS est fière d'annoncer le lancement de sa nouvelle gamme de téléviseurs QLED 2025, offrant une qualité d'image révolutionnaire grâce à la technologie Quantum Dot.",
+    "image": "https://images.unsplash.com/photo-1593359677879-a4bb92f4834a?w=600&q=80",
+    "category": "Produits",
+    "date": "2025-06-15",
+    "readTime": 3
+  },
+  {
+    "id": "news-002",
+    "title": "Extension du réseau SAV : 5 nouveaux centres ouvrent leurs portes",
+    "excerpt": "IRIS continue d'étendre son réseau après-vente avec l'ouverture de 5 nouveaux centres SAV à travers l'Algérie.",
+    "content": "Afin d'améliorer la proximité et la qualité du service après-vente, IRIS a inauguré 5 nouveaux centres SAV dans les wilayas de Tébessa, M'Sila, Mostaganem, Skikda et Bouïra.",
+    "image": "https://images.unsplash.com/photo-1497366216548-37526070297c?w=600&q=80",
+    "category": "Service",
+    "date": "2025-05-20",
+    "readTime": 2
+  },
+  {
+    "id": "news-003",
+    "title": "Campagne de mise à jour gratuite firmware pour les Smart TV IRIS",
+    "excerpt": "IRIS offre une campagne de mise à jour firmware gratuite pour tous les téléviseurs Smart TV achetés avant 2024.",
+    "content": "Dans le cadre de son engagement envers ses clients, IRIS lance une campagne nationale de mise à jour gratuite du firmware pour les détenteurs de téléviseurs Smart TV IRIS acquis avant janvier 2024.",
+    "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&q=80",
+    "category": "Mise à jour",
+    "date": "2025-04-10",
+    "readTime": 4
+  }
+]
