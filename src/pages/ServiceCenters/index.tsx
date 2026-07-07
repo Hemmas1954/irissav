@@ -3,7 +3,7 @@ import { MapContainer, TileLayer, Marker, Popup, useMap } from 'react-leaflet';
 import L from 'leaflet';
 import 'leaflet/dist/leaflet.css';
 import { motion, AnimatePresence } from 'framer-motion';
-import { Search, Phone, MapPin, Clock, ExternalLink, ChevronRight, CheckCircle } from 'lucide-react';
+import { Search, Phone, MapPin, Clock, ExternalLink, CheckCircle } from 'lucide-react';
 import PageTransition from '../../components/ui/PageTransition';
 import SectionHeader from '../../components/ui/SectionHeader';
 import { getServiceCenters, searchServiceCenters } from '../../services/serviceCenterService';

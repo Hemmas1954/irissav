@@ -22,7 +22,7 @@ import SearchBar from '../../components/ui/SearchBar';
 import { useApp } from '../../context/AppContext';
 import newsData from '../../data/news.json';
 
-const services = (t: ReturnType<typeof useApp>['t']) => [
+const services = [
   {
     icon: Headphones,
     title: 'Support Produit',
@@ -72,7 +72,7 @@ export default function Home() {
   const { t } = useApp();
   const navigate = useNavigate();
   const [searchQuery, setSearchQuery] = useState('');
-  const serviceItems = services(t);
+  const serviceItems = services;
 
   const handleSearch = (query: string) => {
     setSearchQuery(query);
